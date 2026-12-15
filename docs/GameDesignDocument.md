@@ -8,9 +8,8 @@
 
 ## Project Links
 
-- [Playable Game]()
-- [Showcase Recording](INSERT_YOUTUBE_LINK)
-- [Digital Prototype Presentation](INSERT_SLIDES_LINK)
+- [Showcase Recording](https://www.youtube.com/watch?v=tg7J9XUaJlg)
+- [Playable Game](https://jmr245njitedu.itch.io/cat-cafe-showdown)
   
 ## Overview
 
@@ -818,8 +817,6 @@ The following table compares the intended game design with the functionality of 
 | Final game artwork | 8. Game Art | Partially Met | Grayboxed visuals and basic sprites represent the intended environment. |
 | Additional café environments | 4.1 Playing Levels | Unmet | Only one café environment is available in the current prototype. |
 
----
-
 # Known Limitations and Future Development
 
 ## 11.1 Known Limitations
@@ -889,8 +886,6 @@ Introduce additional animations, sound effects, and background music to strength
 ### Additional Game Modes
 
 Explore alternative café layouts, customizable shift lengths, single-player gameplay, and online multiplayer.
-
----
 
 # Conclusion
 
